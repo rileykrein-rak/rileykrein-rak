@@ -1,16 +1,17 @@
-## Hi there 👋
+# Riley Keough
+**Founder, Manifesting Technologies LLC**
 
-<!--
-**rileykrein-rak/rileykrein-rak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I launch AI-powered apps, with over 9 years in SaaS and technology account management, sales, and marketing, including cybersecurity sales at CrowdStrike.
 
-Here are some ideas to get you started:
+## Apps
+### RAKd
+[Website](https://rakd.app) | [App Store](https://apps.apple.com/us/app/rakd-set-your-loose-diamond/id6839419886)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A two-sided marketplace for getting loose diamonds set by independent jewelers. AI reads a stone or its grading report from a photo.
+
+*Netlify serverless functions, Stripe Connect, OpenAI API, Expo*
+
+## How I build
+I design the product and direct the build with Claude Code, then handle testing, releases, and App Store review. App code is private. I'm happy to walk through it in an interview.
+
+**Contact:** rileyakeough@gmail.com
